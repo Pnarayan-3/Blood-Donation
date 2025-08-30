@@ -1,0 +1,60 @@
+🩸 Blood Bank Web App
+
+A modern and responsive Blood Bank website built using React + Tailwind CSS.
+This project is designed to encourage blood donation by providing a simple, user-friendly, and professional platform.
+
+✨ Features
+
+🔥 Responsive Navbar – clean design, mobile-friendly with hamburger menu
+
+🎯 Hero Section – impactful headline with a call-to-action button (Become a Donor)
+
+📊 Donation Awareness – educates users on the importance of blood donation
+
+📱 Mobile-First Design – works seamlessly across devices
+
+🎨 Modern UI – styled using Tailwind CSS
+
+🛠️ Tech Stack
+
+Frontend: React.js, Tailwind CSS
+
+Icons: Lucide React
+
+Build Tool: Vite (or CRA, depending on your setup)
+
+📂 Project Structure
+├── src/
+│   ├── components/
+│   │   ├── Navbar.js        # Responsive navigation bar
+│   │   ├── HeroSection.js   # Hero banner with CTA
+│   ├── App.js               # Main app component
+│   ├── index.css            # Tailwind styles
+│   └── main.jsx             # Entry point
+├── public/                  # Static assets
+├── package.json             # Dependencies & scripts
+└── README.md                # Project documentation
+
+🚀 Getting Started
+1️⃣ Clone the repository
+git clone https://github.com/your-username/blood-bank-web.git
+cd blood-bank-web
+
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Run the project locally
+npm run dev
+
+
+Now open 👉 http://localhost:5173 (if using Vite) to view the app.
+
+🎯 How It Works
+
+The Navbar provides quick navigation between pages (Home, Donor, About Us).
+
+The Hero Section highlights the importance of blood donation with a CTA button.
+
+Users can explore donor pages, learn about blood donation, and register to donate (future scope).
+
+
